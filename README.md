@@ -1,12 +1,12 @@
 # Praktikum, Trainee-Programme und Werkstudentenstellen in der Schweiz
 
-Praktikumsstellen, Trainee-Programme, Werkstudentenstellen und Abschlussarbeiten in der Schweiz, auf Deutsch, Französisch, Italienisch und Englisch, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 24. Jeder Jobtitel führt zum Stelleninserat auf FoundRole.
+Praktikumsstellen, Trainee-Programme, Werkstudentenstellen und Abschlussarbeiten in der Schweiz, auf Deutsch, Französisch, Italienisch und Englisch, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 31. Jeder Jobtitel führt zum Stelleninserat auf FoundRole.
 
-## 24 Stellen nach Kategorie
+## 31 Stellen nach Kategorie
 
-- [Praktikum](#praktikum): 18
+- [Praktikum](#praktikum): 23
 - [Stage](#stage): 4
-- [Trainee](#trainee): 1
+- [Trainee](#trainee): 3
 - [Werkstudent und Abschlussarbeit](#werkstudent-und-abschlussarbeit): 1
 
 ## Mehr auf FoundRole
@@ -24,8 +24,13 @@ Weitere [Praktikumsstellen auf FoundRole](https://ch.foundrole.com/jobs?query=Pr
 
 | Stelle | Unternehmen | Ort | Lohn | Veröffentlicht |
 | --- | --- | --- | --- | --- |
+| [Praktikantin / Praktikant Tagesschule](https://ch.foundrole.com/jobs/praktikantin-praktikant-tagesschule-at-kanton-schwyz-01a2caf4-1859-7d7b-9161-8fb8aa1ed1bd?utm_source=github&utm_medium=repo&utm_campaign=ch-praktikum-trainee) | Kanton Schwyz | Schwyz, Schwyz |  | 31.12.2026 |
+| [PRAKTIKUM als Naildesignerin 100%](https://ch.foundrole.com/jobs/praktikum-als-naildesignerin-at-diamond-nails-and-beauty-spa-gmbh-01a2c862-6c0e-7a4d-a1ec-6d4505777973?utm_source=github&utm_medium=repo&utm_campaign=ch-praktikum-trainee) | Diamond Nails & Beauty Spa GmbH | Oftringen, Aargau |  | 30.12.2026 |
+| [Praktikum Strategic Communications & Content Creation (6 Monate, 80-100%, alle Geschlechter)](https://ch.foundrole.com/jobs/praktikum-strategic-communications-and-content-creation-at-lufthansa-group-01a2c7fc-3def-77f5-9173-51b5276749bc?utm_source=github&utm_medium=repo&utm_campaign=ch-praktikum-trainee) | Swiss International Air Lines AG · Lufthansa Group | Kloten, Zürich |  | 30.12.2026 |
+| [Hochschulpraktikant/-in, Staatssekretariat, Stab Abteilung Frieden und Menschenrechte](https://ch.foundrole.com/jobs/hochschulpraktikant-in-staatssekretariat-stab-abteilung-frieden-und-menschenrechte-at-schweizerische-bundesverwaltung-01a2c743-588a-7181-931a-03e898bcf4dd?utm_source=github&utm_medium=repo&utm_campaign=ch-praktikum-trainee) | Eidgenössisches Departement für auswärtige Angelegenheiten EDA · Schweizerische Bundesverwaltung | Bern, Bern |  | 30.12.2026 |
 | [Anwaltspraktikum Obergericht Strafabteilung (1. SK/BK), 80% - 100%](https://ch.foundrole.com/jobs/anwaltspraktikum-obergericht-strafabteilung-at-kantonspolizei-bern-01a2c5c6-ad4a-7f86-a800-67b50b594bb3?utm_source=github&utm_medium=repo&utm_campaign=ch-praktikum-trainee) | Kantonspolizei Bern | Bern, Bern |  | 30.12.2026 |
 | [Praktikant/-in im Bereich Pflege](https://ch.foundrole.com/jobs/praktikant-in-im-bereich-pflege-at-swiss-medical-network-01a2c59c-092a-7892-a9de-7adb6467162a?utm_source=github&utm_medium=repo&utm_campaign=ch-praktikum-trainee) | Swiss Medical Network | Zürich, Zürich |  | 30.12.2026 |
+| [Praktikant/in Betreuung Justizvollzug (a)](https://ch.foundrole.com/jobs/praktikant-in-betreuung-justizvollzug-at-schulen-luzern-01a2c5c7-e9e9-7ee7-bce0-745020a5d637?utm_source=github&utm_medium=repo&utm_campaign=ch-praktikum-trainee) | Schulen Luzern | Kriens, Luzern |  | 29.12.2026 |
 | [Praktikantin/Praktikant Pflege 80% - 100%](https://ch.foundrole.com/jobs/praktikantin-praktikant-pflege-at-spital-muri-01a2c5c6-8bd5-7e98-ad4c-97f75afad25e?utm_source=github&utm_medium=repo&utm_campaign=ch-praktikum-trainee) | Spital Muri | Muri AG, Aargau |  | 29.12.2026 |
 | [Praktikantin](https://ch.foundrole.com/jobs/praktikantin-at-kinderkrippe-zaubergarten-gmbh-01a2c5c6-8bd7-78a6-823b-8d6ad6a4a5d7?utm_source=github&utm_medium=repo&utm_campaign=ch-praktikum-trainee) | Kinderkrippe Zaubergarten GmbH | Rupperswil, Aargau |  | 29.12.2026 |
 | [Praktikantin / Praktikant Tagesschule](https://ch.foundrole.com/jobs/praktikantin-praktikant-tagesschule-at-kanton-schwyz-01a2a775-cbac-7eaf-bfdc-dc4f30488ecf?utm_source=github&utm_medium=repo&utm_campaign=ch-praktikum-trainee) | Schulen Kanton Schwyz · Kanton Schwyz | Freienbach, Schwyz |  | 29.12.2026 |
@@ -56,6 +61,8 @@ Weitere [Praktikumsstellen auf FoundRole](https://ch.foundrole.com/jobs?query=Pr
 
 | Stelle | Unternehmen | Ort | Lohn | Veröffentlicht |
 | --- | --- | --- | --- | --- |
+| [Store Manager Trainee (a) 100% für die Region Aargau](https://ch.foundrole.com/jobs/store-manager-trainee-fur-die-region-aargau-at-jysk-01a29d52-cd94-7199-91aa-d89dc0089ec0?utm_source=github&utm_medium=repo&utm_campaign=ch-praktikum-trainee) | JYSK | Zofingen, Aargau |  | 31.12.2026 |
+| [Store Manager Trainee (a) 80-100% für die Filiale Herisau](https://ch.foundrole.com/jobs/store-manager-trainee-fur-die-filiale-at-jysk-01a2c8a3-a8aa-7e6f-8b3f-8d22d1c10c5b?utm_source=github&utm_medium=repo&utm_campaign=ch-praktikum-trainee) | JYSK | Herisau, Appenzell Ausserrhoden |  | 30.12.2026 |
 | [Trainee Private Jet Consultant - CHF 70'000 + 10% Commission (German Speaking)](https://ch.foundrole.com/jobs/trainee-private-jet-consultant-chf-70000-plus-commission-at-air-charter-service-01a2c671-d69d-71f2-ad19-a650a8dc0bdd?utm_source=github&utm_medium=repo&utm_campaign=ch-praktikum-trainee) | Air Charter Service | Meyrin, Genf | 70.000 CHF/Jahr | 30.12.2026 |
 
 ## Werkstudent und Abschlussarbeit
