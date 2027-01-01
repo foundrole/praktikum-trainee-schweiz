@@ -1,11 +1,11 @@
 # Praktikum, Trainee-Programme und Werkstudentenstellen in der Schweiz
 
-Praktikumsstellen, Trainee-Programme, Werkstudentenstellen und Abschlussarbeiten in der Schweiz, auf Deutsch, Französisch, Italienisch und Englisch, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 31. Jeder Jobtitel führt zum Stelleninserat auf FoundRole.
+Praktikumsstellen, Trainee-Programme, Werkstudentenstellen und Abschlussarbeiten in der Schweiz, auf Deutsch, Französisch, Italienisch und Englisch, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 35. Jeder Jobtitel führt zum Stelleninserat auf FoundRole.
 
-## 31 Stellen nach Kategorie
+## 35 Stellen nach Kategorie
 
-- [Praktikum](#praktikum): 23
-- [Stage](#stage): 4
+- [Praktikum](#praktikum): 26
+- [Stage](#stage): 5
 - [Trainee](#trainee): 3
 - [Werkstudent und Abschlussarbeit](#werkstudent-und-abschlussarbeit): 1
 
@@ -24,7 +24,10 @@ Weitere [Praktikumsstellen auf FoundRole](https://ch.foundrole.com/jobs?query=Pr
 
 | Stelle | Unternehmen | Ort | Lohn | Veröffentlicht |
 | --- | --- | --- | --- | --- |
+| [Praktikum Pflege Bettenstationen 80-100% (m/w/d)](https://ch.foundrole.com/jobs/praktikum-pflege-bettenstationen-at-spital-mannedorf-01a2a7bb-1fa7-76aa-9308-ceb678213bb8?utm_source=github&utm_medium=repo&utm_campaign=ch-praktikum-trainee) | Spital Männedorf | Maennedorf, Zürich |  | 31.12.2026 |
+| [Junior Architect Port Development Intern](https://ch.foundrole.com/jobs/junior-architect-development-intern-at-msc-cruises-01a2cf00-89aa-7f47-b352-7e388d49e241?utm_source=github&utm_medium=repo&utm_campaign=ch-praktikum-trainee) | MSC Cruises | Bern, Bern |  | 31.12.2026 |
 | [Praktikantin / Praktikant Tagesschule](https://ch.foundrole.com/jobs/praktikantin-praktikant-tagesschule-at-kanton-schwyz-01a2caf4-1859-7d7b-9161-8fb8aa1ed1bd?utm_source=github&utm_medium=repo&utm_campaign=ch-praktikum-trainee) | Kanton Schwyz | Schwyz, Schwyz |  | 31.12.2026 |
+| [Praktikantin/Praktikant 80 - 100% (für 6 Monate mit Option auf Verlängerung)](https://ch.foundrole.com/jobs/praktikantin-praktikant-at-burghof-pestalozzi-jugendstatte-01a2cf06-daaf-7558-aadc-caa15936364f?utm_source=github&utm_medium=repo&utm_campaign=ch-praktikum-trainee) | Burghof Pestalozzi Jugendstätte | Dielsdorf, Zürich |  | 30.12.2026 |
 | [PRAKTIKUM als Naildesignerin 100%](https://ch.foundrole.com/jobs/praktikum-als-naildesignerin-at-diamond-nails-and-beauty-spa-gmbh-01a2c862-6c0e-7a4d-a1ec-6d4505777973?utm_source=github&utm_medium=repo&utm_campaign=ch-praktikum-trainee) | Diamond Nails & Beauty Spa GmbH | Oftringen, Aargau |  | 30.12.2026 |
 | [Praktikum Strategic Communications & Content Creation (6 Monate, 80-100%, alle Geschlechter)](https://ch.foundrole.com/jobs/praktikum-strategic-communications-and-content-creation-at-lufthansa-group-01a2c7fc-3def-77f5-9173-51b5276749bc?utm_source=github&utm_medium=repo&utm_campaign=ch-praktikum-trainee) | Swiss International Air Lines AG · Lufthansa Group | Kloten, Zürich |  | 30.12.2026 |
 | [Hochschulpraktikant/-in, Staatssekretariat, Stab Abteilung Frieden und Menschenrechte](https://ch.foundrole.com/jobs/hochschulpraktikant-in-staatssekretariat-stab-abteilung-frieden-und-menschenrechte-at-schweizerische-bundesverwaltung-01a2c743-588a-7181-931a-03e898bcf4dd?utm_source=github&utm_medium=repo&utm_campaign=ch-praktikum-trainee) | Eidgenössisches Departement für auswärtige Angelegenheiten EDA · Schweizerische Bundesverwaltung | Bern, Bern |  | 30.12.2026 |
@@ -52,6 +55,7 @@ Weitere [Praktikumsstellen auf FoundRole](https://ch.foundrole.com/jobs?query=Pr
 
 | Stelle | Unternehmen | Ort | Lohn | Veröffentlicht |
 | --- | --- | --- | --- | --- |
+| [Stages de découverte au Centre logistique de l'armée d'Othmarsingen](https://ch.foundrole.com/jobs/stages-de-decouverte-au-centre-logistique-de-larmee-d-at-armee-suisse-base-logistique-de-larmee-bla-01a2d06f-cc10-7b36-a54d-71cf5cb17391?utm_source=github&utm_medium=repo&utm_campaign=ch-praktikum-trainee) | Armée suisse - Base logistique de l'armée BLA | Othmarsingen, Aargau |  | 01.01.2027 |
 | [Stage de traduction de six mois (80 à 100 %) auprès de la Chancellerie d'Etat](https://ch.foundrole.com/jobs/stage-de-traduction-de-six-mois-aupres-de-la-chancellerie-detat-at-etat-de-fribourg-staat-freiburg-01a2c638-3bb1-77db-8747-e710322f6bf4?utm_source=github&utm_medium=repo&utm_campaign=ch-praktikum-trainee) | Etat de Fribourg - Staat Freiburg | Freiburg, Freiburg |  | 29.12.2026 |
 | [Stagiaire de haute école à l'unité de Révision interne (1435)](https://ch.foundrole.com/jobs/stagiaire-de-haute-ecole-a-lunite-de-revision-interne-at-office-federal-de-linformatique-et-de-la-telecom-ofit-01a2c1dc-6285-76ee-8384-8a4ab69d89f6?utm_source=github&utm_medium=repo&utm_campaign=ch-praktikum-trainee) | Office fédéral de l'informatique et de la télécom. OFIT | Zollikofen, Bern |  | 29.12.2026 |
 | [Stagiaire Achats](https://ch.foundrole.com/jobs/stagiaire-achats-at-audemars-piguet-sa-01a2b061-d13a-7198-89e8-5aeb6733d884?utm_source=github&utm_medium=repo&utm_campaign=ch-praktikum-trainee) | Audemars Piguet SA | Le Brassus, Waadt |  | 25.12.2026 |
